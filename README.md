@@ -83,8 +83,9 @@ assets/
   live in `assets/img/sponsors/` (AVIF) and `assets/img/schools/`; each links to the partner's site.
   To add/change a sponsor, drop a logo in `assets/img/sponsors/` and update the tier in
   `sponsors.html`.
-- The **2025 robot** is listed as undocumented (per the context repo) — fill it in when a team member
-  provides details.
+- The **2025 robot** (Sponge) is named but its build story is still unwritten — fill it in when a team
+  member provides details. Robot photos are placeholder slots under `assets/img/robots/` — drop the real
+  files in (chassisbot.jpg, sponge.jpg, melodie.jpg, megastuf.jpg, cronkbot.jpg) and they'll display.
 - The **News** page is static; swap in real posts as needed.
 - Each page shares the same header/footer — update all pages together (or later move to a tiny
   include/build step if you outgrow plain HTML).
