@@ -435,6 +435,17 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); letter-spacing: -0.01em; }
 .impact-highlight p { color: var(--text-2); font-size: 0.93rem; }
 .impact-highlight p b { color: var(--text); }
 
+/* ---------- Impact: community service ---------- */
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.service-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: linear-gradient(180deg, var(--surface), var(--bg-2)); transition: border-color 0.3s; }
+.service-card:hover { border-color: var(--line-strong); }
+.service-card h3 { font-size: 1.05rem; margin: 1.1rem 1.2rem 0.5rem; }
+.service-card p { color: var(--text-2); font-size: 0.93rem; margin: 0 1.2rem 1rem; }
+.service-card .tag-2 { margin: 0 1.2rem 1.3rem; display: inline-block; }
+.service-photo { position: relative; height: 190px; background: var(--bg-2); border-bottom: 1px solid var(--line); display: grid; place-items: center; }
+.service-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--line-strong); padding: 0.5rem 0.75rem; border-radius: 6px; }
+
 /* ---------- Sponsors ---------- */
 .sponsor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-bottom: 2rem; }
 .sponsor-slot { min-height: 120px; display: grid; place-items: center; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; background: var(--bg-2); }
@@ -691,6 +702,7 @@ button { font-family: inherit; }
   .stat:last-child { grid-column: span 2; }
   .about-grid, .results-grid { grid-template-columns: 1fr; }
   .impact-grid, .news-grid, .quick-grid { grid-template-columns: 1fr; }
+  .service-grid { grid-template-columns: 1fr; }
   .sponsor-grid { grid-template-columns: repeat(2, 1fr); }
   .involve-grid { grid-template-columns: 1fr; }
   .event-card { position: static; }
