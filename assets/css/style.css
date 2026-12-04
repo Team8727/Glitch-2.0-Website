@@ -160,13 +160,10 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); letter-spacing: -0.01em; }
 
 .brand { display: flex; align-items: center; gap: 0.7rem; }
 .brand-mark {
-  width: 34px; height: 34px;
-  display: grid; place-items: center;
-  font-family: var(--font-mono);
-  font-weight: 700; font-size: 1.15rem;
-  color: var(--neon);
-  border: 1px solid var(--neon);
-  box-shadow: 0 0 14px var(--neon-glow), inset 0 0 10px rgba(4,249,4,0.25);
+  width: 40px; height: 40px;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px var(--neon-glow));
 }
 .brand-name { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.04em; color: var(--text); }
 .brand-name span { color: var(--neon); }
