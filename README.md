@@ -24,7 +24,7 @@ message ticker on the home page, a live countdown to THOR West 2026, and full
 |------|------|----------|
 | Home | `index.html` | Hero, origins teaser, highlights, stats |
 | Our Story | `about.html` | **Why 2.0** — the Glitch 5854 → 8727 story + simplified ethos |
-| Robots | `robots.html` | Robot archive (CronkBot → MEGASTUF → Melodie → 2026 chassisbot) |
+| Robots | `robots.html` | Robot archive (CronkBot → MEGASTUF → Melodie → 2026 Floggy) |
 | Results | `results.html` | 2026 season table, awards timeline, THOR West countdown |
 | Impact | `impact.html` | Outreach + Sustainability world record |
 | Sponsors | `sponsors.html` | Founding schools (SILSA + AHS) + tiered sponsor logos |
@@ -84,8 +84,10 @@ assets/
   To add/change a sponsor, drop a logo in `assets/img/sponsors/` and update the tier in
   `sponsors.html`.
 - The **2025 robot** (Sponge) is named but its build story is still unwritten — fill it in when a team
-  member provides details. Robot photos are placeholder slots under `assets/img/robots/` — drop the real
-  files in (chassisbot.jpg, sponge.jpg, melodie.jpg, megastuf.jpg, cronkbot.jpg) and they'll display.
+  member provides details. Robot and season photos live in `assets/img/robots/` (`floggy.jpg` plus the
+  Floggy-season gallery: `floggy-arena.jpg`, `floggy-team-avh.jpg`, `floggy-team-unc.jpg`,
+  `floggy-team-8727.jpg`; then `sponge.jpg`, `melodie.jpg`, `melodie-team-2024.jpg`, `megastuf.jpg`).
+  CronkBot still uses a placeholder slot — drop in `cronkbot.jpg` and it'll display.
 - The **News** page is static; swap in real posts as needed.
 - Each page shares the same header/footer — update all pages together (or later move to a tiny
   include/build step if you outgrow plain HTML).

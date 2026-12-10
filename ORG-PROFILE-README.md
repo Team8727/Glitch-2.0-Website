@@ -103,7 +103,7 @@ everyone can learn from. **Everyone's welcome. Everyone builds.**
     <th align="left">Robot</th>
     <th align="left">Mech highlights</th>
   </tr>
-  <tr><td><b>2026</b></td><td><b><span style="color:#04F904">CHASSISBOT</span></b></td><td>Swerve + fixed 45° flywheel shooter · PathPlanner auto · 15–3–0 home event win</td></tr>
+  <tr><td><b>2026</b></td><td><b><span style="color:#04F904">FLOGGY</span></b></td><td>Swerve + fixed 45° flywheel shooter · PathPlanner auto · 15–3–0 home event win</td></tr>
   <tr><td><b>2024</b></td><td><b>Melodie</b> <sub>"Beluga"</sub></td><td>First swerve · pivoting speaker/amp shooter · ×2 Blue Banners · Worlds 2024</td></tr>
   <tr><td><b>2023</b></td><td><b>MEGASTUF</b> <sub>"the goose"</sub></td><td>2DOF arm on 320° turret · state-space control · Excellence in Engineering</td></tr>
   <tr><td><b>2022</b></td><td><b>CronkBot</b></td><td>Belt elevator + auto indexer · adjustable hood · Rookie All Star</td></tr>
